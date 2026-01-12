@@ -39,13 +39,13 @@ Os dados foram **customizados exclusivamente para este projeto**, representando 
 - DAX (Data Analysis Expressions)
 
 ## 🖼️ Capturas de Tela
-![image](https://github.com/user-attachments/assets/e72b8f21-cad5-4b4f-a5c1-0224b4b4ab6f)
+![Dashboard Visão Cliente com métricas principais: 1999 clientes, salário médio de 51,98 mil, e totais de compras por canal. Gráficos de barras mostram clientes por escolaridade e estado civil.](https://github.com/user-attachments/assets/e72b8f21-cad5-4b4f-a5c1-0224b4b4ab6f)
 
-![image](https://github.com/user-attachments/assets/63bda6ed-e5f0-4887-8f87-e68715149049)
+![Dashboard Visão Comportamento de Gasto do Cliente. Gráfico de dispersão relaciona gastos com salário anual. Árvore de decomposição mostra gastos por estado civil e escolaridade. Gráficos de barras mostram gastos por número de filhos e adolescentes em casa.](https://github.com/user-attachments/assets/63bda6ed-e5f0-4887-8f87-e68715149049)
 
-![image](https://github.com/user-attachments/assets/7ff4865c-ee55-4248-9490-a9faed290144)
+![Dashboard Visão de Performance das Campanhas. Gráficos mostram adesão às campanhas por número de filhos, resultado geral (16% compraram), detalhamento por perfil demográfico e relação com salário médio.](https://github.com/user-attachments/assets/7ff4865c-ee55-4248-9490-a9faed290144)
 
-![image](https://github.com/user-attachments/assets/fcb15981-a8e9-44b9-bc12-8ef96eb25ad8)
+![Dashboard Visão dos Padrões de Compra Por Ponto de Venda. Gráfico combinado exibe gastos por categoria em cada país. Gráfico de linhas mostra a evolução dos gastos por ano e país de 2018 a 2023.](https://github.com/user-attachments/assets/fcb15981-a8e9-44b9-bc12-8ef96eb25ad8)
 
 
 
