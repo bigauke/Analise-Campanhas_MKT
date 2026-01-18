@@ -33,19 +33,40 @@ O projeto está dividido em **4 visões principais**:
 ## 🧾 Fonte dos Dados
 Os dados foram **customizados exclusivamente para este projeto**, representando informações fictícias de clientes e campanhas de marketing de uma empresa.
 
+## 📚 Dicionário de Dados
+Abaixo estão descritas as principais variáveis contidas no arquivo `dados_marketing.csv`:
+
+| Coluna | Descrição |
+| :--- | :--- |
+| `ID` | Identificador único do cliente |
+| `Ano Nascimento` | Ano de nascimento do cliente |
+| `Escolaridade` | Nível educacional (ex: Mestrado, Doutorado) |
+| `Estado Civil` | Estado civil do cliente (ex: Solteiro, Casado) |
+| `Salario Anual` | Renda anual do cliente |
+| `Filhos em Casa` | Quantidade de filhos crianças na residência |
+| `Adolescentes em Casa` | Quantidade de filhos adolescentes na residência |
+| `Data Cadastro` | Data de cadastro do cliente na base |
+| `Dias Desde Ultima Compra` | Número de dias desde a última transação |
+| `Gasto com [Categoria]` | Valor gasto nas categorias (Eletrônicos, Brinquedos, Móveis, Utilidades, Alimentos, Vestuário) |
+| `Numero de Compras [Canal]` | Quantidade de compras por canal (Desconto, Web, Catálogo, Loja) |
+| `Numero Visitas WebSite Mes` | Número de visitas ao site no último mês |
+| `Compra na Campanha [1-5]` | Indicador binário (1=Sim, 0=Não) de adesão às campanhas específicas |
+| `Comprou` | Indicador geral se o cliente comprou (Target) |
+| `Pais` | País de residência do cliente |
+
 ## 🖥️ Tecnologias
 - Power BI Desktop
 - Power Query
 - DAX (Data Analysis Expressions)
 
 ## 🖼️ Capturas de Tela
-![image](https://github.com/user-attachments/assets/e72b8f21-cad5-4b4f-a5c1-0224b4b4ab6f)
+![Dashboard Visão Cliente: Exibe métricas principais como Total de Clientes, Salário Anual Médio e gráficos de distribuição por Escolaridade e Estado Civil](https://github.com/user-attachments/assets/e72b8f21-cad5-4b4f-a5c1-0224b4b4ab6f)
 
-![image](https://github.com/user-attachments/assets/63bda6ed-e5f0-4887-8f87-e68715149049)
+![Dashboard Visão Comportamento de Gasto: Gráficos de dispersão relacionando Gastos com Salário Anual e árvores de decomposição por Estado Civil e Escolaridade](https://github.com/user-attachments/assets/63bda6ed-e5f0-4887-8f87-e68715149049)
 
-![image](https://github.com/user-attachments/assets/7ff4865c-ee55-4248-9490-a9faed290144)
+![Dashboard Performance das Campanhas: Análise de conversão com gráficos de pizza e matriz detalhada por perfil demográfico](https://github.com/user-attachments/assets/7ff4865c-ee55-4248-9490-a9faed290144)
 
-![image](https://github.com/user-attachments/assets/fcb15981-a8e9-44b9-bc12-8ef96eb25ad8)
+![Dashboard Padrões de Compra por País: Comparativo de gastos por categoria em diferentes países e evolução temporal dos gastos](https://github.com/user-attachments/assets/fcb15981-a8e9-44b9-bc12-8ef96eb25ad8)
 
 
 
