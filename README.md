@@ -30,6 +30,26 @@ O projeto está dividido em **4 visões principais**:
 - Criação de **gráficos interativos**
 - **Slicer e segmentações** para facilitar a análise
 
+## 📚 Dicionário de Dados
+
+Abaixo, uma descrição das principais colunas disponíveis no arquivo `dados_marketing.csv`:
+
+- **ID**: Identificador único do cliente.
+- **Ano Nascimento**: Ano de nascimento do cliente.
+- **Escolaridade**: Nível de escolaridade.
+- **Estado Civil**: Estado civil.
+- **Salario Anual**: Renda anual do cliente.
+- **Filhos em Casa**: Número de crianças pequenas na residência.
+- **Adolescentes em Casa**: Número de adolescentes na residência.
+- **Data Cadastro**: Data em que o cliente se cadastrou.
+- **Dias Desde Ultima Compra**: Quantidade de dias desde a última transação.
+- **Gasto com...**: Valores gastos em diferentes categorias (Eletrônicos, Brinquedos, Móveis, Utilidades, Alimentos, Vestuário).
+- **Numero de Compras...**: Quantidade de compras realizadas por canal (Desconto, Web, Catálogo, Loja).
+- **Numero Visitas WebSite Mes**: Número de visitas ao site no último mês.
+- **Compra na Campanha [1-5]**: Indicador se o cliente aceitou a oferta na respectiva campanha.
+- **Comprou**: Indicador binário se o cliente realizou compra (alvo).
+- **Pais**: País de localização do cliente.
+
 ## 🧾 Fonte dos Dados
 Os dados foram **customizados exclusivamente para este projeto**, representando informações fictícias de clientes e campanhas de marketing de uma empresa.
 
@@ -39,13 +59,13 @@ Os dados foram **customizados exclusivamente para este projeto**, representando 
 - DAX (Data Analysis Expressions)
 
 ## 🖼️ Capturas de Tela
-![image](https://github.com/user-attachments/assets/e72b8f21-cad5-4b4f-a5c1-0224b4b4ab6f)
+![Dashboard Visão do Cliente mostrando KPIs de total de clientes, salário médio e gráficos de distribuição por escolaridade e estado civil.](https://github.com/user-attachments/assets/e72b8f21-cad5-4b4f-a5c1-0224b4b4ab6f)
 
-![image](https://github.com/user-attachments/assets/63bda6ed-e5f0-4887-8f87-e68715149049)
+![Dashboard Visão de Comportamento de Gasto, com gráficos de dispersão de gastos por salário e barras por número de filhos.](https://github.com/user-attachments/assets/63bda6ed-e5f0-4887-8f87-e68715149049)
 
-![image](https://github.com/user-attachments/assets/7ff4865c-ee55-4248-9490-a9faed290144)
+![Dashboard Visão de Performance das Campanhas, detalhando taxas de conversão e eficácia por canal.](https://github.com/user-attachments/assets/7ff4865c-ee55-4248-9490-a9faed290144)
 
-![image](https://github.com/user-attachments/assets/fcb15981-a8e9-44b9-bc12-8ef96eb25ad8)
+![Dashboard Visão dos Padrões de Compra por País, com mapa e gráficos comparativos regionais.](https://github.com/user-attachments/assets/fcb15981-a8e9-44b9-bc12-8ef96eb25ad8)
 
 
 
