@@ -39,13 +39,19 @@ Os dados foram **customizados exclusivamente para este projeto**, representando 
 - DAX (Data Analysis Expressions)
 
 ## 🖼️ Capturas de Tela
-![image](https://github.com/user-attachments/assets/e72b8f21-cad5-4b4f-a5c1-0224b4b4ab6f)
+![Dashboard Visão Cliente no Power BI, exibindo cartões com KPIs como Total de Clientes e Salário Anual Médio, além de gráficos de barras para escolaridade e estado civil](https://github.com/user-attachments/assets/e72b8f21-cad5-4b4f-a5c1-0224b4b4ab6f)
 
-![image](https://github.com/user-attachments/assets/63bda6ed-e5f0-4887-8f87-e68715149049)
+![Dashboard Visão Comportamento de Compra do Cliente, mostrando gráfico de dispersão de Gastos x Salário Anual e gráfico de decomposição por Estado Civil e Escolaridade](https://github.com/user-attachments/assets/63bda6ed-e5f0-4887-8f87-e68715149049)
 
-![image](https://github.com/user-attachments/assets/7ff4865c-ee55-4248-9490-a9faed290144)
+![Dashboard Visão de Performance das Campanhas de Marketing, com gráfico de barras empilhadas de compras por campanha e gráfico de pizza de resultado das campanhas](https://github.com/user-attachments/assets/7ff4865c-ee55-4248-9490-a9faed290144)
 
-![image](https://github.com/user-attachments/assets/fcb15981-a8e9-44b9-bc12-8ef96eb25ad8)
+![Dashboard Visão dos Padrões de Compra Por Ponto de Venda, apresentando gráfico de barras combinadas de gastos por categoria e país, e gráfico de linhas de total de gastos por ano e país](https://github.com/user-attachments/assets/fcb15981-a8e9-44b9-bc12-8ef96eb25ad8)
+
+## 🚀 Como Executar
+
+1. Baixe o arquivo `marketing.pbix` deste repositório.
+2. Abra o arquivo utilizando o [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/).
+3. Os dados já estão carregados, mas caso necessário, a fonte de dados é o arquivo `dados_marketing.csv` (separador `;`).
 
 
 
