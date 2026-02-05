@@ -39,13 +39,13 @@ Os dados foram **customizados exclusivamente para este projeto**, representando 
 - DAX (Data Analysis Expressions)
 
 ## 🖼️ Capturas de Tela
-![image](https://github.com/user-attachments/assets/e72b8f21-cad5-4b4f-a5c1-0224b4b4ab6f)
+![Dashboard Visão do Cliente](https://github.com/user-attachments/assets/e72b8f21-cad5-4b4f-a5c1-0224b4b4ab6f)
 
-![image](https://github.com/user-attachments/assets/63bda6ed-e5f0-4887-8f87-e68715149049)
+![Dashboard Comportamento de Compra](https://github.com/user-attachments/assets/63bda6ed-e5f0-4887-8f87-e68715149049)
 
-![image](https://github.com/user-attachments/assets/7ff4865c-ee55-4248-9490-a9faed290144)
+![Dashboard Performance das Campanhas](https://github.com/user-attachments/assets/7ff4865c-ee55-4248-9490-a9faed290144)
 
-![image](https://github.com/user-attachments/assets/fcb15981-a8e9-44b9-bc12-8ef96eb25ad8)
+![Dashboard Padrões de Compra por País](https://github.com/user-attachments/assets/fcb15981-a8e9-44b9-bc12-8ef96eb25ad8)
 
 
 
